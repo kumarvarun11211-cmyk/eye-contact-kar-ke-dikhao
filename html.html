@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>eye contact with tiger</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff4e50, #f9d423);
+      color: white;
+    }
+    h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    #timer {
+      font-size: 50px;
+      margin-top: 20px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(45deg, #36d1dc, #5b86e5);
+      color: white;
+      font-weight: bold;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Eye contact with tiger
+rule - no smiling, no giggling</h1>
+  <button id="startBtn" onclick="startCountdown()">Start</button>
+  <div id="timer">5</div>
+
+  <script>
+    function startCountdown() {
+      let timeLeft = 5;
+      document.getElementById("startBtn").disabled = true;
+      document.getElementById("timer").textContent = timeLeft;
+
+      let countdown = setInterval(() => {
+        timeLeft--;
+        document.getElementById("timer").textContent = timeLeft;
+
+        if (timeLeft <= 0) {
+          clearInterval(countdown);
+          window.location.href = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AUtKXGCUZbnDHHvlJ9RuWMcexLhg0acj4cMnD-yBL9Pm00K6m2IUiV0mzKxv-lmZt_E&usqp=CAU";
+        }
+      }, 1000);
+    }
+  </script>
+
+</body>
+</html>
